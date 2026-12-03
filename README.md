@@ -33,7 +33,7 @@ J’aime dev (sinon je serais pas là), les jeux vidéo (original), le jeu de r�
   </td>
   <td>
   <div align="center" style="width: 100%">
-    <img align="center" alt="Mcolerique's Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mcolerique&layout=compact&hide=html,tex,jupyter%20notebook&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
+    <img align="center" alt="Mcolerique's Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mcolerique&layout=compact&hide=html,tex,jupyter%20notebook&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
   </div>
   </td>
 </tr>
@@ -49,20 +49,20 @@ J’aime dev (sinon je serais pas là), les jeux vidéo (original), le jeu de r�
     <div align="middle"><b>Featured Projects</b><br></div>
     <div align="middle">
       <a href="https://github.com/Mcolerique/polymorphe">
-        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=polymorphe&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
+        <img width=320 style="margin-bottom: 10px;" src="https://github-stats-extended.vercel.app/api/pin/?username=Mcolerique&repo=polymorphe&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
       </a>
       <br>
       <a href="https://github.com/Mcolerique/There-Is-No-Audit">
-        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=There-Is-No-Audit&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
+        <img width=320 style="margin-bottom: 10px;" src="https://github-stats-extended.vercel.app/api/pin/?username=Mcolerique&repo=There-Is-No-Audit&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
       </a>
       <br>
       <a href="https://github.com/Mcolerique/Snake-en-assembleur">
-        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=Snake-en-assembleur&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
+        <img width=320 style="margin-bottom: 10px;" src="https://github-stats-extended.vercel.app/api/pin/?username=Mcolerique&repo=Snake-en-assembleur&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
       </a>
       <a href="https://github.com/Mcolerique/Gestion-BDD-Winforms">
-        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=Gestion-BDD-Winforms&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
+        <img width=320 style="margin-bottom: 10px;" src="https://github-stats-extended.vercel.app/api/pin/?username=Mcolerique&repo=Gestion-BDD-Winforms&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
       </a>
     </div>
   </td>
-  </table>
-</div>
+</tr>
+</table>
