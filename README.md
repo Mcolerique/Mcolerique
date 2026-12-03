@@ -19,16 +19,16 @@ J’aime dev (sinon je serais pas là), les jeux vidéo (original), le jeu de r�
   <div align="center"><b>Langages</b></div>
   <div align="center">
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=c,java,html,css,php,cs" />
+      <img src="https://skillicons.dev/icons?i=c,java,react,typescript,html,css,php,cs" />
     </a>
   </div>
   <div align="center"><b>Outils</b></div>
   <div align="center">
-    <img src="https://skillicons.dev/icons?i=linux,vscodium,idea,gitlab,github" />
+    <img src="https://skillicons.dev/icons?i=linux,vscodium,idea,godot,git" />
   </div>
   <div align="center"><b>Frameworks</b></div>
   <div align="center">
-    <img src="https://skillicons.dev/icons?i=laravel" />
+    <img src="https://skillicons.dev/icons?i=laravel,dotnet" />
   </div>
   </td>
   <td>
