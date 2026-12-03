@@ -48,12 +48,12 @@ J’aime dev (sinon je serais pas là), les jeux vidéo (original), le jeu de r�
   <td valign="middle" width="50%">
     <div align="middle"><b>Featured Projects</b><br></div>
     <div align="middle">
-      <a href="https://github.com/Mcolerique/POOkemon">
-        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=POOkemon&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
+      <a href="https://github.com/Mcolerique/polymorphe">
+        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=polymorphe&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
       </a>
       <br>
-      <a href="https://github.com/Mcolerique/projet-Yams">
-        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=projet-Yams&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
+      <a href="https://github.com/Mcolerique/There-Is-No-Audit">
+        <img width=320 style="margin-bottom: 10px;" src="https://github-readme-stats.vercel.app/api/pin/?username=Mcolerique&repo=There-Is-No-Audit&show_icons=true&theme=dracula&hide_border=true&border_radius=30">
       </a>
       <br>
       <a href="https://github.com/Mcolerique/Snake-en-assembleur">
